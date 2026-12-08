@@ -21,9 +21,5 @@
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=therikky-lk&hide_border=true&background=0d1117&ring=ff8a3d&fire=ff8a3d&currStreakLabel=f4e3d0&sideLabels=8b949e&currStreakNum=ff8a3d&sideNums=f4e3d0&dates=8b949e" />
-
-<br/>
-
 [![therikky-lk's GitHub stats](https://gitshine.com/card/therikky-lk)](https://gitshine.com/stats/therikky-lk)
 </div>
